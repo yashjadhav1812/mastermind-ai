@@ -1,4 +1,6 @@
+<div align='center'>
 
+<img src="docs/Logo.jpeg" width="150" alt="MasterMind-AI Logo">
 
 # ♟️ MASTERmind AI
 
