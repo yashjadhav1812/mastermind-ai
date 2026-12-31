@@ -2,6 +2,8 @@
 
 <img src="docs/Logo.jpeg" width="150" alt="MasterMind-AI Logo">
 
+</div>
+
 # ♟️ MASTERmind AI
 
 ### An Agentic AI-Powered Grievance Redressal Ecosystem
